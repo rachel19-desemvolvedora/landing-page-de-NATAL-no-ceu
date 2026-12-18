@@ -1,0 +1,266 @@
+<!DOCTYPE html> <!-- Declara o documento como HTML5 -->
+<html lang="pt-BR"> <!-- Define o idioma da página como português do Brasil -->
+<head> <!-- Início do cabeçalho de metadados -->
+  <meta charset="UTF-8" /> <!-- Garante codificação UTF-8 para acentos e emojis -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" /> <!-- Ajusta a escala em telas móveis -->
+  <title>Natal no CEU Rei Pelé — Landing Page Interativa</title> <!-- Título exibido na aba do navegador -->
+  <script src="https://cdn.tailwindcss.com"></script> <!-- Carrega o Tailwind CSS via CDN -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" /> <!-- Otimiza conexão com o Google Fonts -->
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /> <!-- Otimiza conexão cruzada de fontes -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" /> <!-- Importa a fonte Inter -->
+  <link rel="stylesheet" href="./css/style.css" /> <!-- Vincula a folha de estilos externa -->
+</head> <!-- Fim do head -->
+<body class="min-h-screen flex flex-col selection:bg-amber-400 selection:text-slate-950"> <!-- Corpo em coluna com altura mínima de tela -->
+  <header class="site-header sticky top-0 z-40 glass-panel border-b border-white/10"> <!-- Cabeçalho fixo com efeito vidro -->
+    <div class="site-header__inner max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 sm:py-6 flex flex-wrap items-center justify-between gap-4"> <!-- Contêiner interno do cabeçalho -->
+      <a href="#arena-natal" class="flex items-center gap-3.5 group focus:outline-none"> <!-- Link âncora para a arena do jogo -->
+        <div class="relative w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-white p-1.5 shadow-lg transition-transform duration-300 group-hover:scale-105"> <!-- Moldura circular do emblema -->
+          <svg viewBox="0 0 120 120" class="w-full h-full" aria-label="Emblema CEU Rei Pelé"> <!-- SVG do emblema do CEU -->
+            <circle cx="60" cy="60" r="56" fill="#ffffff" stroke="#e2e8f0" stroke-width="2" /> <!-- Fundo branco com borda -->
+            <path d="M 14 78 A 48 48 0 0 1 46 14" fill="none" stroke="#0066cc" stroke-width="5" stroke-linecap="round" /> <!-- Arco azul -->
+            <path d="M 52 13 A 48 48 0 0 1 94 30" fill="none" stroke="#15803d" stroke-width="5" stroke-linecap="round" /> <!-- Arco verde -->
+            <path d="M 98 36 A 48 48 0 0 1 88 94" fill="none" stroke="#ea580c" stroke-width="5" stroke-linecap="round" /> <!-- Arco laranja -->
+            <path d="M 82 99 A 48 48 0 0 1 20 84" fill="none" stroke="#eab308" stroke-width="5" stroke-linecap="round" /> <!-- Arco amarelo -->
+            <circle cx="38" cy="36" r="4.2" fill="#0066cc" /> <!-- Ponto azul superior esquerdo -->
+            <path d="M34 44 h12 v6 h-12 a4 4 0 0 1 -4 -4 v-2" fill="#0066cc" /> <!-- Traço horizontal azul -->
+            <path d="M44 34 v12 h6 v-12 a4 4 0 0 0 -4 -4 h-2" fill="#0066cc" /> <!-- Traço vertical azul -->
+            <circle cx="82" cy="36" r="4.2" fill="#15803d" /> <!-- Ponto verde superior direito -->
+            <path d="M86 44 h-12 v6 h12 a4 4 0 0 0 4 -4 v-2" fill="#15803d" /> <!-- Traço horizontal verde -->
+            <path d="M76 34 v12 h6 v-12 a4 4 0 0 1 4 -4 h2" fill="#15803d" /> <!-- Traço vertical verde -->
+            <circle cx="38" cy="84" r="4.2" fill="#ea580c" /> <!-- Ponto laranja inferior esquerdo -->
+            <path d="M34 76 h12 v6 h-12 a4 4 0 0 0 -4 4 v2" fill="#ea580c" /> <!-- Traço horizontal laranja -->
+            <path d="M44 86 v-12 h6 v12 a4 4 0 0 1 -4 4 h-2" fill="#ea580c" /> <!-- Traço vertical laranja -->
+            <circle cx="82" cy="84" r="4.2" fill="#eab308" /> <!-- Ponto amarelo inferior direito -->
+            <path d="M86 76 h-12 v6 h12 a4 4 0 0 1 4 4 v2" fill="#eab308" /> <!-- Traço horizontal amarelo -->
+            <path d="M76 86 v-12 h6 v12 a4 4 0 0 0 4 4 h2" fill="#eab308" /> <!-- Traço vertical amarelo -->
+          </svg> <!-- Fim do SVG -->
+        </div> <!-- Fim da moldura -->
+
+        <div> <!-- Bloco de texto da marca -->
+          <div class="flex items-center gap-2"> <!-- Linha do título e selo -->
+            <span class="text-xl sm:text-2xl font-black tracking-tight text-white">CEU</span> <!-- Nome CEU -->
+            <span class="px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider rounded-full bg-amber-400/20 text-amber-300 border border-amber-400/30"> <!-- Badge Natal 2D -->
+              Natal 2D <!-- Texto do badge -->
+            </span> <!-- Fim do badge -->
+          </div> <!-- Fim da linha -->
+          <p class="text-xs sm:text-sm font-semibold text-slate-300">Rei Pelé • Especial Festivo</p> <!-- Subtítulo -->
+        </div> <!-- Fim do bloco de texto -->
+      </a> <!-- Fim do link do logo -->
+
+      <div class="header-logos-strip bg-white rounded-2xl px-4 sm:px-5 py-2.5 shadow-md flex items-center gap-4 sm:gap-6 overflow-x-auto max-w-full" aria-label="Logos institucionais AvançaTech, Phorte Educacional e Prefeitura de São Paulo"> <!-- Faixa de logos -->
+        <div class="avancatech-logo flex items-center shrink-0" aria-label="AvançaTech"> <!-- Contêiner AvançaTech -->
+          <img src="./img/logoAvancaTech.webp" alt="Logo AvançaTech" class="avancatech-img h-9 sm:h-11 w-auto object-contain shrink-0" /> <!-- Imagem AvançaTech -->
+        </div> <!-- Fim AvançaTech -->
+        <span class="h-8 w-px bg-slate-200 shrink-0" aria-hidden="true"></span> <!-- Divisor vertical -->
+        <div class="phorte-logo flex items-center shrink-0" aria-label="Phorte Educacional"> <!-- Contêiner Phorte -->
+          <img src="./img/logo_associacao-de-educacao-e-novas-tecnologias-phorte.png" alt="Logo Phorte Educacional" class="phorte-img h-9 sm:h-11 w-auto object-contain shrink-0" /> <!-- Imagem Phorte -->
+        </div> <!-- Fim Phorte -->
+        <span class="h-8 w-px bg-slate-200 shrink-0" aria-hidden="true"></span> <!-- Divisor vertical -->
+        <div class="prefeitura-sp-logo flex items-center shrink-0" aria-label="PREFEITURA DE SÃO PAULO"> <!-- Contêiner Prefeitura SP -->
+          <img src="./img/LOGO_PREFEITURADESAOPAULO_HORIZONTAL_COLORIDO_PARAFUNDOCLARO_PT (5).png" alt="Logo Prefeitura de São Paulo" class="prefeitura-sp-img h-10 sm:h-12 w-auto object-contain shrink-0" /> <!-- Imagem Prefeitura SP -->
+        </div> <!-- Fim Prefeitura SP -->
+      </div> <!-- Fim da faixa de logos -->
+
+      <nav class="flex items-center gap-2.5 sm:gap-3.5" aria-label="Navegação principal"> <!-- Menu de navegação -->
+        <a href="#arena-natal" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-200 hover:text-amber-300 hover:bg-white/5 transition"> <!-- Link Arena -->
+          Arena &amp; Jogo <!-- Rótulo Arena -->
+        </a> <!-- Fim Link Arena -->
+        <a href="#decoracao-ceu" class="px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-slate-200 hover:text-amber-300 hover:bg-white/5 transition"> <!-- Link Espaços -->
+          Espaços do CEU <!-- Rótulo Espaços -->
+        </a> <!-- Fim Link Espaços -->
+        <button id="headerRestartBtn" type="button" class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-bold bg-gradient-to-r from-amber-400 to-yellow-500 text-slate-950 hover:brightness-110 active:scale-95 transition shadow-md cursor-pointer"> <!-- Botão reiniciar -->
+          Reiniciar Partida <!-- Texto do botão -->
+        </button> <!-- Fim botão -->
+      </nav> <!-- Fim nav -->
+    </div> <!-- Fim inner -->
+  </header> <!-- Fim header -->
+
+  <main class="flex-1"> <!-- Conteúdo principal -->
+    <section id="arena-natal" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-10"> <!-- Seção do jogo -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-5"> <!-- Cabeçalho da arena -->
+        <div> <!-- Coluna de título e regras -->
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-semibold mb-2"> <!-- Selo -->
+            <span>🎄</span> <!-- Ícone -->
+            <span>Pátio Iluminado • Árvores com Pisca-Pisca •</span> <!-- Descrição do selo -->
+          </div> <!-- Fim selo -->
+          <h1 class="text-2xl sm:text-4xl font-black tracking-tight text-white"> <!-- Título principal -->
+            Natal no <span class="text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-yellow-400 to-emerald-400">CEU Rei Pelé</span> <!-- Destaque gradiente -->
+          </h1> <!-- Fim h1 -->
+          <p class="text-sm sm:text-base text-slate-300 mt-1 max-w-2xl"> <!-- Instruções -->
+            Ajude o <strong class="text-amber-300">Pelé</strong> com a taça dourada a coletar <strong class="text-emerald-300">20 presentes</strong> lançados pelo Papai Noel no trenó! Máximo de <strong class="text-rose-300">5 erros</strong> permitidos. <!-- Texto de meta -->
+          </p> <!-- Fim p -->
+        </div> <!-- Fim coluna -->
+
+        <div class="grid grid-cols-3 gap-2.5 sm:gap-3 shrink-0"> <!-- Placar -->
+          <div class="glass-panel rounded-2xl px-3.5 py-2.5 text-center border border-emerald-400/25"> <!-- Card acertos -->
+            <span class="block text-[11px] uppercase tracking-wider text-emerald-300 font-bold">Acertos</span> <!-- Rótulo -->
+            <span id="scoreDisplay" class="text-xl sm:text-2xl font-black text-white">0 / 20</span> <!-- Valor -->
+          </div> <!-- Fim card -->
+          <div class="glass-panel rounded-2xl px-3.5 py-2.5 text-center border border-rose-400/25"> <!-- Card erros -->
+            <span class="block text-[11px] uppercase tracking-wider text-rose-300 font-bold">Erros</span> <!-- Rótulo -->
+            <span id="errorsDisplay" class="text-xl sm:text-2xl font-black text-white">0 / 5</span> <!-- Valor -->
+          </div> <!-- Fim card -->
+          <div class="glass-panel rounded-2xl px-3.5 py-2.5 text-center border border-amber-400/25"> <!-- Card status -->
+            <span class="block text-[11px] uppercase tracking-wider text-amber-300 font-bold">Status</span> <!-- Rótulo -->
+            <span id="statusDisplay" class="text-xs sm:text-sm font-extrabold text-amber-300 leading-tight block mt-1">Em Jogo</span> <!-- Valor -->
+          </div> <!-- Fim card -->
+        </div> <!-- Fim placar -->
+      </div> <!-- Fim cabeçalho arena -->
+
+      <div class="mb-4 glass-panel rounded-2xl p-3 border border-white/10"> <!-- Contêiner da barra de progresso -->
+        <div class="flex items-center justify-between text-xs font-semibold text-slate-300 mb-1.5"> <!-- Legenda da barra -->
+          <span>Progresso rumo à meta natalina</span> <!-- Texto -->
+          <span id="progressPercentText" class="text-amber-300 font-bold">0%</span> <!-- Percentual -->
+        </div> <!-- Fim legenda -->
+        <div class="w-full h-3 rounded-full bg-slate-900/90 overflow-hidden p-0.5 border border-white/10"> <!-- Trilho -->
+          <div id="progressBarFill" class="h-full rounded-full bg-gradient-to-r from-emerald-400 via-amber-300 to-yellow-400 transition-all duration-200" style="width: 0%;"></div> <!-- Preenchimento -->
+        </div> <!-- Fim trilho -->
+      </div> <!-- Fim progresso -->
+
+      <div class="relative w-full h-[460px] sm:h-[540px] lg:h-[580px] rounded-3xl overflow-hidden festive-glow border-2 border-amber-300/30 bg-[#08132b]"> <!-- Caixa do canvas -->
+        <canvas id="gameCanvas"></canvas> <!-- Canvas 2D do jogo -->
+
+        <div class="pointer-events-none absolute top-3 right-3 sm:top-4 sm:right-4 flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-950/65 backdrop-blur-md border border-white/15"> <!-- Selo superior -->
+          <span class="w-2.5 h-2.5 rounded-full bg-amber-400 animate-pulse"></span> <!-- Ponto pulsante -->
+          <span class="text-[11px] sm:text-xs font-extrabold tracking-wide text-white">CEU REI PELÉ</span> <!-- Texto -->
+        </div> <!-- Fim selo -->
+
+        <div id="gameOverlay" class="hidden absolute inset-0 z-20 flex items-center justify-center p-4 bg-slate-950/75 backdrop-blur-md"> <!-- Modal final -->
+          <div id="overlayCard" class="max-w-md w-full rounded-3xl glass-panel border border-white/20 p-6 sm:p-7 text-center shadow-2xl"> <!-- Cartão do modal -->
+            <div id="overlayIcon" class="w-16 h-16 mx-auto mb-3 rounded-2xl bg-rose-500/20 border border-rose-400/40 flex items-center justify-center text-3xl">🎁</div> <!-- Ícone -->
+            <h2 id="overlayTitle" class="text-xl sm:text-2xl font-black text-white mb-2">voce perdeu reinicie o jogo novamente</h2> <!-- Título -->
+            <p id="overlaySubtitle" class="text-sm text-slate-300 mb-6"> <!-- Descrição -->
+              Você precisa coletar 20 presentes com no máximo 5 erros. Clique abaixo para começar uma nova partida no CEU Rei Pelé. <!-- Texto -->
+            </p> <!-- Fim p -->
+            <button id="overlayActionBtn" type="button" class="pulse-ring w-full py-3.5 px-6 rounded-2xl font-extrabold text-sm sm:text-base bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 text-slate-950 hover:brightness-110 active:scale-[0.98] transition cursor-pointer"> <!-- Botão reiniciar -->
+              Reiniciar Jogo Novamente <!-- Rótulo -->
+            </button> <!-- Fim botão -->
+          </div> <!-- Fim cartão -->
+        </div> <!-- Fim overlay -->
+      </div> <!-- Fim caixa canvas -->
+
+      <div class="mt-5 grid grid-cols-1 lg:grid-cols-12 gap-4 items-center"> <!-- Barra de controles -->
+        <div class="lg:col-span-5 flex items-center justify-center sm:justify-start gap-3"> <!-- Direcionais -->
+          <button id="btnMoveLeft" type="button" aria-label="Mover Pelé para a esquerda" class="flex-1 sm:flex-initial px-5 py-3.5 rounded-2xl glass-panel border border-white/15 hover:border-amber-400/50 active:scale-95 active:bg-amber-400/20 font-bold text-sm text-white flex items-center justify-center gap-2 transition select-none cursor-pointer"> <!-- Botão esquerda -->
+            <span class="text-lg">⬅️</span> <!-- Seta -->
+            <span>Esquerda (A / ←)</span> <!-- Texto -->
+          </button> <!-- Fim botão -->
+          <button id="btnMoveRight" type="button" aria-label="Mover Pelé para a direita" class="flex-1 sm:flex-initial px-5 py-3.5 rounded-2xl glass-panel border border-white/15 hover:border-amber-400/50 active:scale-95 active:bg-amber-400/20 font-bold text-sm text-white flex items-center justify-center gap-2 transition select-none cursor-pointer"> <!-- Botão direita -->
+            <span>Direita (D / →)</span> <!-- Texto -->
+            <span class="text-lg">➡️</span> <!-- Seta -->
+          </button> <!-- Fim botão -->
+        </div> <!-- Fim direcionais -->
+
+        <div class="lg:col-span-7 flex flex-wrap items-center justify-center lg:justify-end gap-2.5"> <!-- Efeitos e reset -->
+          <button id="toggleLightsBtn" type="button" class="px-4 py-2.5 rounded-2xl glass-panel border border-amber-400/30 hover:border-amber-300 text-xs sm:text-sm font-bold text-amber-200 flex items-center gap-2 transition cursor-pointer"> <!-- Toggle luzes -->
+            <span>✨</span> <!-- Ícone -->
+            <span id="lightsLabel">Pisca-Pisca: Festivo</span> <!-- Rótulo -->
+          </button> <!-- Fim botão -->
+          <button id="toggleSnowBtn" type="button" class="px-4 py-2.5 rounded-2xl glass-panel border border-sky-400/30 hover:border-sky-300 text-xs sm:text-sm font-bold text-sky-200 flex items-center gap-2 transition cursor-pointer"> <!-- Toggle neve -->
+            <span>❄️</span> <!-- Ícone -->
+            <span id="snowLabel">Neve: Suave</span> <!-- Rótulo -->
+          </button> <!-- Fim botão -->
+          <button id="resetArenaBtn" type="button" class="px-4 py-2.5 rounded-2xl bg-emerald-500/20 border border-emerald-400/40 hover:bg-emerald-500/30 text-xs sm:text-sm font-bold text-emerald-200 flex items-center gap-2 transition cursor-pointer"> <!-- Reset arena -->
+            <span>🔄</span> <!-- Ícone -->
+            <span>Reiniciar Jogo</span> <!-- Rótulo -->
+          </button> <!-- Fim botão -->
+        </div> <!-- Fim efeitos -->
+      </div> <!-- Fim barra controles -->
+    </section> <!-- Fim seção arena -->
+
+    <section id="decoracao-ceu" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 border-t border-white/10"> <!-- Seção espaços -->
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8"> <!-- Cabeçalho da seção -->
+        <div> <!-- Texto introdutório -->
+          <span class="text-xs font-extrabold uppercase tracking-widest text-amber-400">Arquitetura &amp; Tradição</span> <!-- Kicker -->
+          <h2 class="text-2xl sm:text-3xl font-black text-white mt-1">CEU Rei Pelé Iluminado para o Natal</h2> <!-- Título -->
+          <p class="text-sm sm:text-base text-slate-300 mt-1 max-w-2xl"> <!-- Descrição -->
+            Explore os espaços icônicos do CEU Rei Pelé: fachadas azuis e amarelas, quadra esportiva, piscinas e árvores de Natal com pisca-pisca. <!-- Texto -->
+          </p> <!-- Fim p -->
+        </div> <!-- Fim texto -->
+
+        <div class="flex flex-wrap gap-2" role="tablist" aria-label="Destaques do CEU Rei Pelé"> <!-- Abas -->
+          <button data-spot="pele" type="button" class="spot-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold bg-amber-400 text-slate-950 transition cursor-pointer">🏆 Pelé &amp; Taça</button> <!-- Aba Pelé -->
+          <button data-spot="predios" type="button" class="spot-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold glass-panel text-slate-200 hover:text-amber-300 transition cursor-pointer">🏢 Prédios Azuis &amp; Amarelos</button> <!-- Aba prédios -->
+          <button data-spot="quadra" type="button" class="spot-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold glass-panel text-slate-200 hover:text-amber-300 transition cursor-pointer">🏀 Quadra &amp; Piscinas</button> <!-- Aba quadra -->
+          <button data-spot="arvores" type="button" class="spot-tab px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold glass-panel text-slate-200 hover:text-amber-300 transition cursor-pointer">🎄 Árvores &amp; Pisca-Pisca</button> <!-- Aba árvores -->
+        </div> <!-- Fim abas -->
+      </div> <!-- Fim cabeçalho -->
+
+      <div id="spotShowcase" class="glass-panel rounded-3xl p-6 sm:p-8 border border-amber-300/25 mb-8 grid grid-cols-1 md:grid-cols-12 gap-6 items-center"> <!-- Destaque ativo -->
+        <div class="md:col-span-8"> <!-- Coluna info -->
+          <div id="spotBadge" class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-400/15 text-amber-300 text-xs font-bold mb-3"> <!-- Badge -->
+            <span id="spotBadgeIcon">⚽</span> <!-- Ícone -->
+            <span id="spotBadgeText">Destaque Principal</span> <!-- Texto -->
+          </div> <!-- Fim badge -->
+          <h3 id="spotTitle" class="text-xl sm:text-2xl font-black text-white mb-2">NOSSO CEU</h3> <!-- Título -->
+          <p id="spotDescription" class="text-sm sm:text-base text-slate-300 leading-relaxed"> <!-- Descrição -->
+            Entre suas iniciativas está o Programa Escola Aberta, que oferece oficinas gratuitas para adultos e crianças em escolas públicas aos finais de semana, com atividades educativas, culturais, esportivas e de capacitação profissional.. <!-- Texto -->
+          </p> <!-- Fim p -->
+        </div> <!-- Fim coluna info -->
+
+        <div class="md:col-span-4 bg-slate-950/60 rounded-2xl p-4 border border-white/10"> <!-- Resumo de regras -->
+          <p class="text-xs font-bold uppercase tracking-wider text-emerald-300 mb-2">Regras da Partida</p> <!-- Título regras -->
+          <ul class="space-y-2 text-xs sm:text-sm text-slate-200"> <!-- Lista -->
+            <li class="flex items-center justify-between"><span>Meta de presentes:</span><strong class="text-emerald-300">20 acertos</strong></li> <!-- Meta -->
+            <li class="flex items-center justify-between"><span>Limite de falhas:</span><strong class="text-rose-300">Até 5 erros</strong></li> <!-- Limite -->
+          </ul> <!-- Fim lista -->
+        </div> <!-- Fim resumo -->
+      </div> <!-- Fim destaque -->
+
+        <div class="ceu-cards-grid grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"> <!-- Grelha única para os 4 cartões -->
+        <article class="glass-panel rounded-2xl p-5 border border-white/10 hover:border-blue-400/40 transition flex flex-col items-center text-center min-w-0"> <!-- Cartão QR Code -->
+          <div class="w-36 h-44 rounded-2xl bg-white p-2 shadow-md overflow-hidden mb-3 flex items-center justify-center shrink-0"> <!-- Moldura QR -->
+            <img src="./img/qrcode.png" alt="QR Code Escuta CEU — Scan Me" class="w-full h-full object-contain" /> <!-- Imagem única do QR Code -->
+          </div> <!-- Fim moldura -->
+          <h4 class="font-extrabold text-white text-base mb-1">QR Code — Escuta CEU</h4> <!-- Título -->
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed"> <!-- Descrição -->
+            Escaneie o código com a câmera do celular para acessar o Escuta CEU. <!-- Texto -->
+          </p> <!-- Fim p -->
+        </article> <!-- Fim cartão QR -->
+
+        <article class="glass-panel rounded-2xl p-5 border border-white/10 hover:border-orange-400/40 transition min-w-0"> <!-- Cartão quadra -->
+          <div class="w-11 h-11 rounded-xl bg-orange-500/20 text-orange-300 flex items-center justify-center text-xl mb-3">🏀</div> <!-- Ícone -->
+          <h4 class="font-extrabold text-white text-base mb-1">Quadra &amp; Área de diversão</h4> <!-- Título -->
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed"> <!-- Descrição -->
+            A quadra azul e laranja e as piscinas do complexo compõem o cenário festivo . <!-- Texto -->
+          </p> <!-- Fim p -->
+        </article> <!-- Fim cartão quadra -->
+
+        <article class="glass-panel rounded-2xl p-5 border border-white/10 hover:border-emerald-400/40 transition min-w-0"> <!-- Cartão árvores -->
+          <div class="w-11 h-11 rounded-xl bg-emerald-500/20 text-emerald-300 flex items-center justify-center text-xl mb-3">🎄</div> <!-- Ícone -->
+          <h4 class="font-extrabold text-white text-base mb-1">Árvores com Pisca-Pisca</h4> <!-- Título -->
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed"> <!-- Descrição -->
+            Árvores natalinas ornamentadas com estrelas douradas e coloridaspis com ca-pisca animado ao longo de todo o pátio. <!-- Texto -->
+          </p> <!-- Fim p -->
+        </article> <!-- Fim cartão árvores -->
+
+        <article class="glass-panel rounded-2xl p-5 border border-white/10 hover:border-amber-400/40 transition min-w-0"> <!-- Cartão trenó -->
+          <div class="w-11 h-11 rounded-xl bg-amber-400/20 text-amber-300 flex items-center justify-center text-xl mb-3">🎅</div> <!-- Ícone -->
+          <h4 class="font-extrabold text-white text-base mb-1">Papai Noel</h4> <!-- Título -->
+          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed"> <!-- Descrição -->
+            Papai Noel no  ceu pele com brincadeira divertidas para seu  pequenos . <!-- Texto -->
+          </p> <!-- Fim p -->
+        </article> <!-- Fim cartão trenó -->
+      </div> <!-- Fim grelha única -->
+
+  <footer class="glass-panel border-t border-white/10 py-6 px-4 sm:px-6 lg:px-8"> <!-- Rodapé -->
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-300"> <!-- Contêiner rodapé -->
+      <div class="flex items-center gap-2 font-semibold"> <!-- Crédito -->
+        <span class="text-amber-300">★</span> <!-- Estrela -->
+        <span>CEU Rei Pelé na Celebração natalina</span> <!-- Texto -->
+      </div> <!-- Fim crédito -->
+
+      <a href="mailto:Raquelfoxy19000@gmail.com" class="gmail-gold inline-flex items-center gap-2.5 px-3.5 py-2 rounded-xl bg-amber-400/10 border border-amber-300/35 hover:bg-amber-400/20 hover:border-amber-300/60 transition"> <!-- Link de e-mail -->
+        <svg viewBox="0 0 24 24" class="gmail-gold-icon w-5 h-5 shrink-0" aria-hidden="true"> <!-- Ícone envelope -->
+          <path d="M2 6.5A2.5 2.5 0 0 1 4.5 4h15A2.5 2.5 0 0 1 22 6.5v11a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 17.5v-11Zm2.1-.5 7.9 5.6L19.9 6H4.1Zm15.9 2.2-7.4 5.25a1 1 0 0 1-1.2 0L4 8.2V17.5c0 .28.22.5.5.5h15c.28 0 .5-.22.5-.5V8.2Z" /> <!-- Caminho do envelope -->
+        </svg> <!-- Fim SVG -->
+        <span class="gmail-gold-text font-bold tracking-wide">Raquelfoxy19000@gmail.com</span> <!-- Endereço -->
+      </a> <!-- Fim link -->
+
+      <div class="text-slate-400">→progranado por Raquel</div> <!-- Resumo -->
+    </div> <!-- Fim contêiner -->
+  </footer> <!-- Fim rodapé -->
+
+  <script src="./js/script.js" defer></script> <!-- Carrega o script do jogo após o HTML -->
+</body> <!-- Fim body -->
+</html> <!-- Fim html -->

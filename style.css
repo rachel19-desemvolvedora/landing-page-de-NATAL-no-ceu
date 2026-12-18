@@ -1,0 +1,83 @@
+* { /* Aplica regra a todos os elementos */
+  box-sizing: border-box; /* Inclui borda e padding no cálculo de largura/altura */
+} /* Fim do seletor universal */
+
+body { /* Estilo base da página */
+  font-family: 'Inter', system-ui, -apple-system, sans-serif; /* Define tipografia principal */
+  background-color: #071024; /* Fundo azul noturno */
+  color: #f8fafc; /* Texto claro de alto contraste */
+  overflow-x: hidden; /* Evita rolagem horizontal indesejada */
+} /* Fim body */
+
+.glass-panel { /* Painel translúcido com fallback sólido */
+  background: rgba(12, 24, 52, 0.92); /* Fundo escuro legível mesmo sem blur */
+  backdrop-filter: blur(14px); /* Desfoque de fundo */
+  -webkit-backdrop-filter: blur(14px); /* Desfoque para Safari/WebKit */
+  border: 1px solid rgba(255, 255, 255, 0.14); /* Borda sutil clara */
+  color: #f8fafc; /* Garante contraste do texto */
+} /* Fim .glass-panel */
+
+.ceu-cards-grid { /* Fallback de grelha caso o Tailwind CDN não carregue */
+  display: grid; /* Ativa CSS Grid */
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); /* Colunas responsivas */
+  gap: 1.25rem; /* Espaçamento entre cartões */
+} /* Fim .ceu-cards-grid */
+
+.ceu-cards-grid h4 { /* Garante visibilidade dos títulos dos cartões */
+  color: #ffffff; /* Branco de alto contraste */
+  font-weight: 800; /* Peso forte */
+  margin-bottom: 0.25rem; /* Margem inferior */
+} /* Fim h4 */
+
+.ceu-cards-grid p { /* Garante contraste das descrições */
+  color: #cbd5e1; /* Cinza claro legível sobre fundo escuro */
+} /* Fim p */
+
+.avancatech-img, /* Imagem AvançaTech */
+.phorte-img, /* Imagem Phorte */
+.prefeitura-sp-img { /* Imagem Prefeitura SP */
+  display: block; /* Remove espaço inline */
+  max-width: 100%; /* Evita transbordo em ecrãs estreitos */
+} /* Fim imagens de logo */
+
+#gameCanvas { /* Canvas principal do jogo */
+  display: block; /* Comportamento de bloco */
+  width: 100%; /* Ocupa 100% da largura */
+  height: 100%; /* Ocupa 100% da altura */
+  touch-action: none; /* Evita gestos do navegador durante o toque */
+  cursor: grab; /* Cursor de arraste */
+} /* Fim #gameCanvas */
+
+#gameCanvas:active { /* Estado ativo ao arrastar */
+  cursor: grabbing; /* Cursor de mão fechada */
+} /* Fim #gameCanvas:active */
+
+.gmail-gold { /* Link de e-mail dourado */
+  color: #facc15; /* Cor dourada */
+  text-decoration: none; /* Remove sublinhado */
+} /* Fim .gmail-gold */
+
+.gmail-gold-icon { /* Ícone do e-mail */
+  fill: #facc15; /* Preenchimento dourado */
+  filter: drop-shadow(0 0 6px rgba(250, 204, 21, 0.45)); /* Brilho suave */
+} /* Fim .gmail-gold-icon */
+
+.gmail-gold-text { /* Texto gradiente dourado */
+  background: linear-gradient(90deg, #fde047 0%, #facc15 55%, #eab308 100%); /* Gradiente ouro */
+  -webkit-background-clip: text; /* Recorta fundo no texto */
+  background-clip: text; /* Padrão de recorte */
+  color: transparent; /* Mostra o gradiente */
+} /* Fim .gmail-gold-text */
+
+.pulse-ring { /* Animação do botão principal */
+  animation: pulseRing 2.4s infinite; /* Pulso contínuo */
+} /* Fim .pulse-ring */
+
+@keyframes pulseRing { /* Quadros da animação de pulso */
+  0%, 100% { /* Início e fim */
+    box-shadow: 0 0 0 0 rgba(250, 204, 21, 0.45); /* Anel inicial */
+  } /* Fim 0%/100% */
+  50% { /* Meio do ciclo */
+    box-shadow: 0 0 0 10px rgba(250, 204, 21, 0); /* Expansão e fade */
+  } /* Fim 50% */
+} /* Fim @keyframes */
